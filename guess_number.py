@@ -10,7 +10,5 @@ while True:
         break
     elif guess < number:
         print('Ваше число меньше того, что загадано')
-        continue
     else:
         print('Ваше число больше того, что загадано')
-        continue
